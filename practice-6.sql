@@ -16,3 +16,8 @@
 -- | Burnside               | 10       |
 
 
+SELECT l.neighborhood, COUNT(r.id) AS review_count
+FROM listings l
+LEFT JOIN reviews r
+  ON l.id = r.listing_id
+GROUP BY l.neighborhood;

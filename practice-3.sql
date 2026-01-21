@@ -11,5 +11,9 @@
 -- | Avondale               |
 -- | Belmont Cragin         |
 -- | Beverly                |
+-- +------------------------+
 
-
+select distinct neighborhood
+from listings
+order by neighborhood asc
+limit 10;

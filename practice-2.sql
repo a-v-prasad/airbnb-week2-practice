@@ -20,3 +20,8 @@
 -- | https://www.airbnb.com/rooms/25682427 | 16           |
 
 
+select distinct url, accommodates
+From listings
+where accommodates = 16
+order by id
+limit 17;
